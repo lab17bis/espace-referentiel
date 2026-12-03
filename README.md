@@ -47,6 +47,10 @@ Les widgets sont chargés depuis leur **adresse stable** (`…/v1/`) : une évol
 - Responsable et structure sont des **références à l'annuaire** : renommer une personne ou une structure la renomme partout.
 - La fiche du déclarant est retrouvée par son adresse (`Fiches.Declarant_fiche`) ; l'onglet *Importer* de l'annuaire propose d'ajouter les personnes connues ailleurs dans le document.
 
+## Statistiques de visite
+
+Chaque widget a un onglet *Statistiques* : les visites des pages du document (pages publiques et vues dans Grist) par jour, par heure et par page. Une mise en route d'un clic par document, puis un lien à coller ; rien qui identifie une personne. Le détail est dans le README de chaque widget.
+
 ## Données et droits d'accès
 
 Le référentiel ne contient pas de donnée sensible, mais l'annuaire et les déclarants (nom, adresse) sont des données personnelles : pour une page publique du référentiel, publiez seulement la table `Fiches`, sans les colonnes du déclarant, en suivant l'onglet *Publication* du catalogue. Par défaut, toute personne invitée dans le document peut modifier les fiches ; réservez la validation aux gestionnaires avec les *Permissions avancées* si besoin.
